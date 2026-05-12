@@ -1,0 +1,132 @@
+NOTAS DE INSTALACIÓN DEL SISTEMA PROYECTO: NeoRecicla - Plataforma
+digital móvil y web para la gestión del reciclaje convencional y
+electrónico (RAEE) en el departamento del Huila
+
+1.  Descripción general El presente documento describe la configuración
+    y acceso al prototipo funcional NeoRecicla, desarrollado mediante la
+    herramienta Figma como solución tecnológica orientada a fortalecer
+    la gestión de residuos sólidos convencionales y residuos de aparatos
+    eléctricos y electrónicos (RAEE) en el departamento del Huila.
+
+NeoRecicla integra funcionalidades orientadas a educación ambiental,
+geolocalización de puntos de reciclaje, sistema de incentivos mediante
+puntos, escaneo de residuos y catálogo de recompensas.
+
+El sistema corresponde a un prototipo funcional de alta fidelidad
+validado en entorno simulado, alcanzando un nivel de madurez tecnológica
+TRL5.
+
+2.  Requisitos del sistema
+
+2.1 Requisitos de hardware - Computador o dispositivo móvil - Procesador
+básico de 2 núcleos o superior - Memoria RAM mínima de 2 GB
+
+2.2 Requisitos de software - Navegador web actualizado: - Google
+Chrome - Mozilla Firefox - Microsoft Edge
+
+2.3 Conectividad - Acceso a internet estable
+
+3.  Acceso al prototipo
+
+3.1 Plataforma utilizada El prototipo fue desarrollado en Figma.
+
+3.2 Enlace de acceso Acceder mediante el enlace del prototipo
+correspondiente.
+https://www.figma.com/proto/96LeZdIDo6G3hrgjbD0TWg/NeoRecicla?node-id=2-6&t=ODzcbXDPAeEM7Yxz-1 
+Prototipo interactivo NeoRecicla:
+https://www.figma.com/design/96LeZdIDo6G3hrgjbD0TWg/NeoRecicla?node-id=2-6&m=dev&t=ODzcbXDPAeEM7Yxz-1 
+
+3.3 Modo de visualización - Abrir enlace en navegador web. - Seleccionar
+opción Presentar o Prototype. - Navegar mediante clic entre pantallas
+interactivas.
+
+4.  Estructura funcional del prototipo
+
+-   Pantalla de inicio
+-   Login / Registro
+-   Home Dashboard
+-   Mapa interactivo
+-   Módulo educativo
+-   Directorio ambiental
+-   Billetera de puntos
+-   Catálogo de recompensas
+-   QR de canje
+-   Perfil usuario
+-   Insignias
+-   Notificaciones
+-   Escaneo de residuos
+-   Resultado de escaneo
+
+5.  Flujo de navegación del usuario
+
+6.  Ingreso a pantalla principal
+
+7.  Registro o autenticación
+
+8.  Acceso al dashboard
+
+9.  Navegación entre módulos disponibles
+
+10. Consulta de puntos ecológicos
+
+11. Acumulación de puntos
+
+12. Canje de recompensas
+
+13. Escaneo y clasificación de residuos
+
+14. Validación del prototipo (TRL5) Se realizaron pruebas funcionales
+    básicas en entorno simulado verificando:
+
+-   Navegación entre pantallas: funcional
+-   Acceso a módulos: funcional
+-   Visualización de contenido educativo: funcional
+-   Simulación de puntos y recompensas: funcional
+-   Generación de QR de canje: funcional
+-   Flujo de escaneo de residuos: funcional
+
+7.  Seguridad del sistema (propuesta conceptual)
+
+-   Autenticación de usuarios
+-   Gestión de perfiles
+-   Roles diferenciados
+-   Protección de acceso mediante credenciales
+
+8.  Alcance del sistema y nivel de desarrollo Es importante precisar que
+    NeoRecicla corresponde al desarrollo de un prototipo funcional de
+    alta fidelidad, elaborado mediante la herramienta Figma con fines
+    académicos para validación conceptual y simulación de experiencia de
+    usuario.
+
+En esta fase del proyecto no se realizó programación real, despliegue en
+servidores, implementación de bases de datos ni publicación en tiendas
+móviles o entornos web productivos.
+
+Las funcionalidades presentadas corresponden a simulaciones interactivas
+que permiten evidenciar el comportamiento esperado de la plataforma en
+un entorno controlado, alineado con un nivel de madurez tecnológica
+TRL5.
+
+Este prototipo constituye la base conceptual y técnica para futuras
+fases de desarrollo, donde podría evolucionar hacia una implementación
+real mediante tecnologías móviles y web.
+
+9.  Observaciones NeoRecicla fue desarrollado como prototipo funcional
+    académico orientado a validación conceptual y navegación simulada.
+
+10. Proyección futura
+
+-   Desarrollo móvil o web
+-   Integración de bases de datos
+-   Geolocalización en tiempo real
+-   Clasificación inteligente de residuos
+-   Integración con entidades ambientales y recicladores
+
+11. Conclusión La configuración del prototipo NeoRecicla permite validar
+    de manera funcional una solución tecnológica orientada al
+    fortalecimiento del reciclaje convencional y electrónico en el
+    departamento del Huila.
+
+NeoRecicla no representa aún un producto tecnológico implementado, sino
+una propuesta funcional validada en entorno simulado que establece bases
+sólidas para futuras fases de desarrollo e implementación real.
